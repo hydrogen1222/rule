@@ -8,7 +8,8 @@
 - **文献与引文数据库**：Web of Science、Scopus、Crossref、DOI、ORCID、OpenAlex、Dimensions、PubMed 等。
 - **出版商及期刊**：Elsevier / ScienceDirect、Springer Nature、Wiley、ACS、RSC、Science、Cell、PNAS、AIP、APS、IOP、IEEE、ACM、MDPI 等。
 - **开放科学**：arXiv、ChemRxiv、bioRxiv、Zenodo、Figshare 等。
-- **计算材料**：Materials Project、Materials Cloud、AFLOW、OQMD、NOMAD、CP2K、VASP、QE、LAMMPS 等。
+- **计算材料**：Materials Project、Materials Cloud、AFLOW、OQMD、NOMAD、CP2K、VASP、QE、LAMMPS 等；晶体结构库 ICSD（FIZ）、CCDC、IUCr、RCSB；ORCA 论坛（`orcaforum.kofo.mpg.de`）。
+- **出版商 CDN**：`sciencedirectassets.com`、`els-cdn.com`、`silverchair-cdn.com`、`literatumonline.com`。这些域名放 PDF 和图片，必须与主站同为 DIRECT，机构 IP 授权才不会在下载 PDF 时失效。
 - 国内高校 / 中科院域名：`edu.cn`、`ac.cn`。
 
 **注意：直连不等于可访问或具有数据库权限。** Google Scholar（`scholar.google.com`）和 Google 相关站点默认不强制直连，以免在某些网络环境中打不开。其他国外站点若直连失败，请从规则中移除该域名，或在更靠前的位置设置单独的代理规则。出版商的 PDF 和登录也可能经过第三方域名，需以连接记录排查。
