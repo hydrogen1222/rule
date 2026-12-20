@@ -97,6 +97,15 @@ payload:
   - DOMAIN-SUFFIX,aiche.org
   - DOMAIN-SUFFIX,chemistry-europe.org
   - DOMAIN-SUFFIX,chemistryworld.com
+  - DOMAIN-SUFFIX,springeropen.com
+  - DOMAIN-SUFFIX,electrochem.org
+  - DOMAIN-SUFFIX,ecsdl.org
+
+# 出版商 PDF / 图片 / 静态资源 CDN（主站直连而 PDF 走 CDN 时，两边必须一致，否则机构 IP 授权会失效）
+  - DOMAIN-SUFFIX,sciencedirectassets.com
+  - DOMAIN-SUFFIX,els-cdn.com
+  - DOMAIN-SUFFIX,silverchair-cdn.com
+  - DOMAIN-SUFFIX,literatumonline.com
 
 # 工程、计算机、物理及专业学会
   - DOMAIN-SUFFIX,ieee.org
@@ -133,6 +142,7 @@ payload:
   - DOMAIN-SUFFIX,unpaywall.org
   - DOMAIN-SUFFIX,openaccessbutton.org
   - DOMAIN-SUFFIX,hal.science
+  - DOMAIN-SUFFIX,osti.gov
 
 # 计算材料、结构数据库及科学软件
   - DOMAIN-SUFFIX,materialsproject.org
@@ -142,6 +152,9 @@ payload:
   - DOMAIN-SUFFIX,nomad-lab.eu
   - DOMAIN-SUFFIX,crystallography.net
   - DOMAIN-SUFFIX,fiz-karlsruhe.de
+  - DOMAIN-SUFFIX,ccdc.cam.ac.uk
+  - DOMAIN-SUFFIX,iucr.org
+  - DOMAIN-SUFFIX,rcsb.org
   - DOMAIN-SUFFIX,mpds.io
   - DOMAIN-SUFFIX,openkim.org
   - DOMAIN-SUFFIX,nist.gov
@@ -157,6 +170,7 @@ payload:
   - DOMAIN-SUFFIX,molpro.net
   - DOMAIN-SUFFIX,nwchem-sw.org
   - DOMAIN-SUFFIX,faccts.de
+  - DOMAIN-SUFFIX,orcaforum.kofo.mpg.de
   - DOMAIN-SUFFIX,openbabel.org
   - DOMAIN-SUFFIX,rdkit.org
   - DOMAIN-SUFFIX,cccbdb.nist.gov
