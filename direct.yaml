@@ -101,7 +101,7 @@ payload:
   - DOMAIN-SUFFIX,electrochem.org
   - DOMAIN-SUFFIX,ecsdl.org
 
-# 出版商 PDF / 图片 / 静态资源 CDN（主站直连而 PDF 走 CDN 时，两边必须一致，否则机构 IP 授权会失效）
+# 出版商 PDF / 图片 / 静态资源 CDN（建议与主站走同一路由，以免下载 PDF 时出口 IP 不同）
   - DOMAIN-SUFFIX,sciencedirectassets.com
   - DOMAIN-SUFFIX,els-cdn.com
   - DOMAIN-SUFFIX,silverchair-cdn.com
